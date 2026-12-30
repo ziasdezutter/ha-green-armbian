@@ -1,0 +1,8 @@
+*.img
+*.img.xz
+*.img.gz
+*.img.zst
+*.png
+release-assets/
+.DS_Store
+Thumbs.db

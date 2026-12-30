@@ -1,0 +1,12 @@
+--- orig.dts	2026-12-30 12:24:52.113483496 +0100
++++ patched.dts	2026-12-30 12:24:52.115457522 +0100
+@@ -456,7 +456,8 @@
+ 		status = "okay";
+ 
+ 		rk8601@41 {
+-			compatible = "rockchip,rk8601";
++			compatible = "rockchip,rk8600";
++			fcs,suspend-voltage-selector = <0x01>;
+ 			reg = <0x41>;
+ 			vin-supply = <0x20>;
+ 			regulator-compatible = "rk860x-reg";
